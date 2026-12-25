@@ -1,0 +1,8 @@
+invoice_id,customer_name,invoice_date,amount,due_date,status
+INV-001,Acme Traders,2026-01-05,1250.50,2026-01-20,paid
+INV-002,Beta Stores,2026-01-06,899.99,2026-01-21,pending
+INV-003,Gamma Supplies,not-a-date,450.00,2026-01-22,paid
+INV-004,Delta Mart,2026-01-08,INVALID_AMOUNT,2026-01-23,pending
+INV-005,,2026-01-09,320.75,2026-01-24,paid
+INV-006,Epsilon Ltd,2026-01-10,1500.00,2026-01-25,overdue
+INV-007,Zeta Shop,2026-01-11,750.25,2026-01-26,paid
