@@ -1,0 +1,8 @@
+2026-12-25 - INFO - Row 2 OK: INV-001
+2026-12-25 - INFO - Row 3 OK: INV-002
+2026-12-25 - WARNING - Row 4 MALFORMED: invoice_date invalid date 'not-a-date'
+2026-12-25 - WARNING - Row 5 MALFORMED: amount invalid number 'INVALID_AMOUNT'
+2026-12-25 - WARNING - Row 6 MALFORMED: customer_name missing
+2026-12-25 - INFO - Row 7 OK: INV-006
+2026-12-25 - INFO - Row 8 OK: INV-007
+2026-12-25 - INFO - Done. Valid: 4, Malformed: 3
